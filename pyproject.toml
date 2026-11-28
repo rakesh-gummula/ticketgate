@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticketgate"
+version = "0.1.0"
+description = "A local ticket triage agent with scoped tool access and human-reviewed changes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+ticketgate = "ticketgate.cli:main"
+
+[tool.setuptools]
+packages = ["ticketgate"]
